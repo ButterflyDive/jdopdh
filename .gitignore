@@ -1,0 +1,25 @@
+*.pem
+*.pfx
+*.p12
+*.key
+*.00*/
+*.p7s
+!**/data/xml/*.xml
+*.cer
+# вшитый доверенный корень GOST-TLS тестового УЦ - нужен для testcert
+!testcert/cryptopro-gost-tls-ca.pem
+*.crt
+build/
+*.o
+*.so
+*.log
+__pycache__/
+*.pyc
+data/xml/*_signed.xml
+/cpcert/cpcert
+/cpcert/bin/
+.env
+.idea/
+.vscode/
+.DS_Store
+/IDEAS.md

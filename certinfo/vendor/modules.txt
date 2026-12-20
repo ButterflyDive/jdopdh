@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# github.com/ddulesov/gogost v1.0.0
+## explicit; go 1.12
+github.com/ddulesov/gogost/gost34112012256
+github.com/ddulesov/gogost/internal/gost34112012
